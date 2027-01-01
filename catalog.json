@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "launcher": {
-    "version": "0.2.5",
-    "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/launcher-v0.2.5/69Squad-Launcher.exe",
-    "sha256": "56f565188134a4f7c2b3975e9860550254848a68e0d0eb694df75bcb359f1286",
-    "size": 8985157
+    "version": "0.2.8",
+    "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/launcher-v0.2.8/69Squad-Launcher.exe",
+    "sha256": "81f8305a932094fcc717c5003383f2e4906bf97b5fd6402d17967ce289acc53e",
+    "size": 8992325
   },
   "socials": [
     {
