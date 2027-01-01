@@ -64,6 +64,56 @@
           "description": "Garmin aera 760 модификация для DCS World, добавляющая портативный GPS-навигатор в кабину МиГ-29А.\n\nМодификация создана на основе реального устройства Garmin aera 760 и оснащена навигационной картой с отображением аэродромов, маршрутных точек и маршрутов. Навигатором можно пользоваться прямо во время полёта."
         }
       }
+    },
+    {
+      "id": "garmin-aera760-su-25-69squad",
+      "kind": "mod",
+      "name": "Garmin aera760 Su-25 69squad",
+      "aircraft": "Su-25A",
+      "version": "1.0",
+      "summary": "Garmin aera 760 модифікація для DCS World, що додає портативний GPS-навігатор у кабіну Su-25A.",
+      "description": "Garmin aera 760 модифікація для DCS World, що додає портативний GPS-навігатор у кабіну Su-25A.\nМодифікація створена на основі реального пристрою Garmin aera 760 і має навігаційну карту з відображенням аеродромів, маршрутних точок і маршрутів. Навігатором можна користуватися просто під час польоту.",
+      "requires": "Su-25",
+      "updated": "2027-01-01",
+      "roots": [
+        "Mods/tech/Garmin aera760 Su-25 69squad"
+      ],
+      "unpacked": 1102029499,
+      "parts": [
+        {
+          "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/garmin-aera760-su-25-69squad-v1.0/garmin-aera760-su-25-69squad-1.0.zip",
+          "sha256": "8ffe58729522aa6fb30de21790c3a637a12de97ee547efb49e315d8fb4f8df3a",
+          "size": 352612981
+        }
+      ],
+      "previews": [
+        "previews/garmin-aera760-su-25-69squad/1.0-1-a1adb094.jpg",
+        "previews/garmin-aera760-su-25-69squad/1.0-2-b724902e.jpg",
+        "previews/garmin-aera760-su-25-69squad/1.0-3-c76ff42a.jpg",
+        "previews/garmin-aera760-su-25-69squad/1.0-4-77820217.jpg"
+      ],
+      "loc": {
+        "de": {
+          "name": "Garmin aera760 Su-25 69squad",
+          "summary": "Garmin aera 760 – eine Modifikation für DCS World, die ein tragbares GPS-Navigationsgerät ins Cockpit der Su-25A bringt.",
+          "description": "Garmin aera 760 – eine Modifikation für DCS World, die ein tragbares GPS-Navigationsgerät ins Cockpit der Su-25A bringt.\nDie Modifikation basiert auf dem echten Garmin aera 760 und bietet eine Navigationskarte mit Flugplätzen, Wegpunkten und Routen. Das Navigationsgerät lässt sich direkt während des Fluges bedienen."
+        },
+        "en": {
+          "name": "Garmin aera760 Su-25 69squad",
+          "summary": "Garmin aera 760 – a mod for DCS World that adds a portable GPS navigator to the Su-25A cockpit.",
+          "description": "Garmin aera 760 – a mod for DCS World that adds a portable GPS navigator to the Su-25A cockpit.\nThe mod is based on the real Garmin aera 760 and features a navigation map showing airfields, waypoints, and routes. The navigator can be used right in flight."
+        },
+        "pl": {
+          "name": "Garmin aera760 Su-25 69squad",
+          "summary": "Garmin aera 760 – modyfikacja do DCS World, która dodaje przenośny nawigator GPS do kabiny Su-25A.",
+          "description": "Garmin aera 760 – modyfikacja do DCS World, która dodaje przenośny nawigator GPS do kabiny Su-25A.\nModyfikacja powstała na podstawie prawdziwego urządzenia Garmin aera 760 i oferuje mapę nawigacyjną z lotniskami, punktami trasy i trasami. Z nawigatora można korzystać bezpośrednio podczas lotu."
+        },
+        "ru": {
+          "name": "Garmin aera760 Su-25 69squad",
+          "summary": "Garmin aera 760 — модификация для DCS World, добавляющая портативный GPS-навигатор в кабину Су-25А.",
+          "description": "Garmin aera 760 — модификация для DCS World, добавляющая портативный GPS-навигатор в кабину Су-25А.\nМодификация создана на основе реального устройства Garmin aera 760 и оснащена навигационной картой с отображением аэродромов, маршрутных точек и маршрутов. Навигатором можно пользоваться прямо во время полёта."
+        }
+      }
     }
   ]
 }
