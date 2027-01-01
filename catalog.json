@@ -20,22 +20,22 @@
     {
       "id": "garmin-aera760-69squad",
       "kind": "mod",
-      "name": "Garmin aera760 69squad",
+      "name": "Garmin aera760 MiG-29 69squad",
       "aircraft": "GPS-планшет Garmin aera 760 в кабіні МіГ-29A",
-      "version": "1.5.6",
+      "version": "1.6",
       "summary": "GPS-планшет Garmin aera 760 в кабіні МіГ-29A",
-      "description": "Garmin aera 760 — модифікація для DCS World, що додає портативний GPS-навігатор у кабіну МіГ-29A.\nМодифікація створена на основі реального пристрою Garmin aera 760 і має навігаційну карту з відображенням аеродромів, маршрутних точок і маршрутів. Навігатором можна користуватися просто під час польоту. ",
+      "description": "Garmin aera 760 модифікація для DCS World, що додає портативний GPS-навігатор у кабіну МіГ-29A.\nМодифікація створена на основі реального пристрою Garmin aera 760 і має навігаційну карту з відображенням аеродромів, маршрутних точок і маршрутів. Навігатором можна користуватися просто під час польоту. ",
       "requires": "MiG-29 Fulcrum",
       "updated": "2027-01-01",
       "roots": [
-        "Mods/tech/Garmin aera760 69squad"
+        "Mods/tech/Garmin aera760 MiG-29 69squad"
       ],
-      "unpacked": 906712609,
+      "unpacked": 1101935669,
       "parts": [
         {
-          "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/garmin-aera760-69squad-v1.5.6/garmin-aera760-69squad-1.5.6.zip",
-          "sha256": "91b4e08787563b3e1b834814649250a3f31179e3994517491482f2ff2d050417",
-          "size": 251698852
+          "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/garmin-aera760-69squad-v1.6/garmin-aera760-69squad-1.6.zip",
+          "sha256": "09210c0321e9ac64ec927201b3097188baedf510fc88575d1d2546a9a44cd3be",
+          "size": 352589570
         }
       ],
       "previews": [
@@ -43,10 +43,25 @@
         "previews/garmin-aera760-69squad/1.5.5-2-7d7fc2b4.jpg"
       ],
       "loc": {
+        "de": {
+          "name": "Garmin aera760 MiG-29 69squad",
+          "summary": "Garmin aera 760 eine Modifikation für DCS World, die ein tragbares GPS-Navigationsgerät ins Cockpit der MiG-29A bringt.",
+          "description": "Garmin aera 760 eine Modifikation für DCS World, die ein tragbares GPS-Navigationsgerät ins Cockpit der MiG-29A bringt.\n\nDie Modifikation basiert auf dem echten Garmin aera 760 und bietet eine Navigationskarte mit Flugplätzen, Wegpunkten und Routen. Das Navigationsgerät lässt sich direkt während des Fluges bedienen."
+        },
         "en": {
-          "name": "Garmin aera760 69squad",
+          "name": "Garmin aera760 MiG-29 69squad",
           "summary": " Garmin aera 760 GPS navigator to the MiG-29A",
           "description": "Garmin aera 760 is a DCS World mod that adds a portable GPS navigator to the MiG-29A cockpit.\nIt's based on the real Garmin aera 760 and features a navigation map showing airfields, waypoints and routes. You can use the navigator right in flight."
+        },
+        "pl": {
+          "name": "Garmin aera760 MiG-29 69squad",
+          "summary": "Garmin aera 760 modyfikacja do DCS World, która dodaje przenośny nawigator GPS do kabiny MiG-29A.",
+          "description": "Garmin aera 760 modyfikacja do DCS World, która dodaje przenośny nawigator GPS do kabiny MiG-29A.\nModyfikacja powstała na podstawie prawdziwego urządzenia Garmin aera 760 i oferuje mapę nawigacyjną z lotniskami, punktami trasy i trasami. Z nawigatora można korzystać bezpośrednio podczas lotu."
+        },
+        "ru": {
+          "name": "Garmin aera760 MiG-29 69squad",
+          "summary": "Garmin aera 760 модификация для DCS World, добавляющая портативный GPS-навигатор в кабину МиГ-29А.",
+          "description": "Garmin aera 760 модификация для DCS World, добавляющая портативный GPS-навигатор в кабину МиГ-29А.\n\nМодификация создана на основе реального устройства Garmin aera 760 и оснащена навигационной картой с отображением аэродромов, маршрутных точек и маршрутов. Навигатором можно пользоваться прямо во время полёта."
         }
       }
     }
