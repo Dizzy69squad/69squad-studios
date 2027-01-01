@@ -1,5 +1,11 @@
 {
   "schema": 1,
+  "launcher": {
+    "version": "0.1.7",
+    "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/launcher-v0.1.7/69Squad-Launcher.exe",
+    "sha256": "3532aaa8c600877df2b5e0d976f5752d95168a74177738f54b70517d29038d19",
+    "size": 8921669
+  },
   "socials": [
     {
       "name": "Dizzy(69squad)",
