@@ -10,5 +10,31 @@
       "url": "https://www.tiktok.com/@kroxy69squad"
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "garmin-aera760-69squad",
+      "kind": "mod",
+      "name": "Garmin aera760 69squad",
+      "aircraft": "GPS-планшет Garmin aera 760 в кабіні МіГ-29A",
+      "version": "1.5",
+      "summary": "GPS-планшет Garmin aera 760 в кабіні МіГ-29A",
+      "description": "Garmin aera 760 — модифікація для DCS World, що додає портативний GPS-навігатор у кабіну МіГ-29A.\nМодифікація створена на основі реального пристрою Garmin aera 760 і має навігаційну карту з відображенням аеродромів, маршрутних точок і маршрутів. Навігатором можна користуватися просто під час польоту. \nGarmin aera 760 is a DCS World mod that adds a portable GPS navigator to the MiG-29A cockpit.\nIt's based on the real Garmin aera 760 and features a navigation map showing airfields, waypoints and routes. You can use the navigator right in flight.",
+      "changelog": "Додано підтримку карти Німеччини: тепер на карті Німеччина GPS показує всю місцевість, а не лише аеродроми й маршрутні точки на чорному тлі.\nAdded support for the Germany map: on the Germany map the GPS now shows the full terrain, not just airfields and waypoints on a black background.",
+      "updated": "2027-01-01",
+      "roots": [
+        "Mods/tech/Garmin aera760 69squad"
+      ],
+      "unpacked": 906712609,
+      "parts": [
+        {
+          "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/garmin-aera760-69squad-v1.5/garmin-aera760-69squad-1.5.zip",
+          "sha256": "91b4e08787563b3e1b834814649250a3f31179e3994517491482f2ff2d050417",
+          "size": 251698852
+        }
+      ],
+      "previews": [
+        "previews/garmin-aera760-69squad/1.5-1-7a2ccf1b.jpg"
+      ]
+    }
+  ]
 }
