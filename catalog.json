@@ -22,7 +22,7 @@
       "kind": "mod",
       "name": "Garmin aera760 69squad",
       "aircraft": "GPS-планшет Garmin aera 760 в кабіні МіГ-29A",
-      "version": "1.5.5",
+      "version": "1.5.6",
       "summary": "GPS-планшет Garmin aera 760 в кабіні МіГ-29A",
       "description": "Garmin aera 760 — модифікація для DCS World, що додає портативний GPS-навігатор у кабіну МіГ-29A.\nМодифікація створена на основі реального пристрою Garmin aera 760 і має навігаційну карту з відображенням аеродромів, маршрутних точок і маршрутів. Навігатором можна користуватися просто під час польоту. ",
       "requires": "MiG-29 Fulcrum",
@@ -33,7 +33,7 @@
       "unpacked": 906712609,
       "parts": [
         {
-          "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/garmin-aera760-69squad-v1.5.5/garmin-aera760-69squad-1.5.5.zip",
+          "url": "https://github.com/Dizzy69squad/69squad-studios/releases/download/garmin-aera760-69squad-v1.5.6/garmin-aera760-69squad-1.5.6.zip",
           "sha256": "91b4e08787563b3e1b834814649250a3f31179e3994517491482f2ff2d050417",
           "size": 251698852
         }
